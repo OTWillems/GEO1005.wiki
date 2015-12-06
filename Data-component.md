@@ -22,7 +22,6 @@ The information that serves as input for the plugin is stored in the data model;
 The different layers are explained in more detail in the following subsections.
 
 1. 50 manually generated incidents that are an indication of the incidents that can occur in real life. The attribute table of this layer is shown in figure 2. Every incident has a location (x and y), a timestamp, a type, a subtype and a specification whether it obstructs a road or waterway. 
-
 Based on the type of an incident and whether it obstructs an important road or waterway it is assigned a certain urgency. The incident layer is called _RD_Incidents_Coded_ROT_.
 
 
