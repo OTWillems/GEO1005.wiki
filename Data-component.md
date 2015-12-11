@@ -12,5 +12,4 @@ Describe in specific terms the data component of the SDSS:
 
 In the link below, the datamodel can be found.
 
-[UML Datamodel](file:///C:/Users/Cyntha/Dropbox/Group%20Assignment/Deadlines,%20report%20pieces%20etc/UML%20layers.class.violet.html)
-
+![UML Datamodel](https://github.com/OTWillems/GEO1005/blob/master/TwisterSolutions/WIKI/UML%20datamodel.jpg)
