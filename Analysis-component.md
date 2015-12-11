@@ -8,7 +8,7 @@ Describe in specific terms the analysis component of the SDSS:
 
 # Specify the analysis workflow(s)
 
-In the following paragraphs the steps of the workflow are explained. In the appendix, the UX workflow is added.
+In the following paragraphs the steps of the workflow are explained. 
 
 
 ## INPUT: Define what information is needed 
