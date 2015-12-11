@@ -10,6 +10,8 @@ It should include:
 
 ![](https://www.dropbox.com/pri/get/Group%20Assignment/Deadlines%2C%20report%20pieces%20etc/UX%20Workflow.jpg?_subject_uid=47394586&w=AAAR2oRMRSBQ_zyjpFBJtJ1QCi0rXsZeqvsRHPSa__G08g)
 
+
+
 In the picture'UX workflow' (link above) the user experience workflow diagram is given. It includes the most important actors – the control center and the departments – and the actions they need to take when using the decision support system. The Control center will be using the Plugin, so the steps in their workflow will be explained in more detail, in combination with the conceptual GUI in the link below.
 
 ![](https://www.dropbox.com/pri/get/Group%20Assignment/Deadlines%2C%20report%20pieces%20etc/GUI%20concept.JPG?_subject_uid=47394586&w=AAAioqq0kn0KMVzkYmG4EO6ZrKLKwMUuNGP8R9th2ci8nQ)
