@@ -1,5 +1,3 @@
-This is the home page for your SDSS project.
-
 Include:
 
     Project title
@@ -7,10 +5,8 @@ Include:
     Scenario
     Implementation platform
 
-
-
-# Twister Solutions  
-_Storm Emergency Response Plugin_
+  
+_**Twister Solutions** - Storm Emergency Response Plugin_
 
 Oscar Willems and Cyntha Nijmeijer
 
