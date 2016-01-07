@@ -8,8 +8,12 @@ Include:
   
 ## _Twister Solutions - Storm Emergency Response Plugin_  
 
-    Oscar Willems and Cyntha Nijmeijer
+    Oscar Willems - 
+    Cyntha Nijmeijer - 4157974
 
     Scenario Storm
+    Implementation platform:
+
+_plaatje?_
 
 
