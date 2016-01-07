@@ -17,9 +17,9 @@ The output layers
 ![UML Datamodel](https://github.com/OTWillems/GEO1005/blob/master/TwisterSolutions/WIKI/UML%20datamodel.jpg)
 _plaatje aanpassen!_
 
-# Basemap
+_Basemap_
 bla
 
-# Analysis layers
+_Analysis layers_
 
-# Output layers
+_Output layers_
