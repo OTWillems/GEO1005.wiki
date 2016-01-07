@@ -6,7 +6,7 @@ Include:
     Implementation platform
 
   
-### _Twister Solutions - Storm Emergency Response Plugin
+### _Twister Solutions - Storm Emergency Response Plugin_
 
 
 Oscar Willems and Cyntha Nijmeijer
