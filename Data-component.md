@@ -10,6 +10,6 @@ Describe in specific terms the data component of the SDSS:
 
 # UML Datamodel
 
-    In the link below, the datamodel can be found.
+    In the link below, the datamodel can be found. _layers uitwerken_
 
 ![UML Datamodel](https://github.com/OTWillems/GEO1005/blob/master/TwisterSolutions/WIKI/UML%20datamodel.jpg)
