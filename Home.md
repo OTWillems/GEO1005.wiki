@@ -9,7 +9,8 @@ Include:
 
 
 
-# Twister Solutions - ## Storm Emergency Response Plugin
+# Twister Solutions - 
+## Storm Emergency Response Plugin
 
 Oscar Willems and Cyntha Nijmeijer
 
