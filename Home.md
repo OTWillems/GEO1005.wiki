@@ -5,7 +5,7 @@
  
     Scenario Storm
     Implementation platform: QGIS
-
-
-![]( GEO1005/TwisterSolutions/WIKI/Home (storm roffa).jpg )
+  
+  
+![](https://github.com/OTWillems/GEO1005/blob/master/TwisterSolutions/WIKI/Home%20%28storm%20roffa%29.jpg)
 
