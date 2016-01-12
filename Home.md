@@ -6,6 +6,6 @@
     Scenario Storm
     Implementation platform: QGIS
 
-_plaatje?_
 
+![]( GEO1005/TwisterSolutions/WIKI/Home (storm roffa).jpg )
 
